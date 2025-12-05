@@ -1,0 +1,6 @@
+opencv-python
+numpy
+numba
+torch
+torchvision
+torchaudio
